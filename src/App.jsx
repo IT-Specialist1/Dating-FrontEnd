@@ -390,7 +390,7 @@ function Preferences({ user, onUpdate }) {
   const [ageRange, setAgeRange] = useState(user?.preferences?.ageRange || [18, 65]);
   const [savedMsg, setSavedMsg] = useState("");
 
-  const intentOptions = ["Dating", "Relationship", "Hookup", "Friendship"];
+  const intentOptions = ["Dating", "Relationship", "Hookup", "Friends With Benefits"];
   const interestOptions = ["Music", "Movies", "Fitness", "Foodie", "Travel", "Tech", "Art"];
   const lookingForOptions = ["Chat", "Meetups", "Long-term", "Short-term"];
 
