@@ -165,7 +165,7 @@ function Auth({ onAuthenticated }) {
       id: Date.now(),
       name: form.name.trim(),
       email: form.email.trim().toLowerCase(),
-      password: form.password, // demo only; never store plain text in production
+      password: form.password,
       dob: form.dob,
       profile: {
         bio: "",
