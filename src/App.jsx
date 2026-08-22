@@ -145,6 +145,7 @@ function Auth({ onAuthenticated }) {
     password: "",
     dob: "",
   });
+  // const
   const [error, setError] = useState("");
 
   function update(k, v) {
